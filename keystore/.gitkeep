@@ -1,0 +1,4 @@
+# Letakkan release.jks di folder ini.
+# Nama file dan password dikontrol lewat environment variable:
+#   INJECTAPK_KEYSTORE, INJECTAPK_STORE_PASSWORD,
+#   INJECTAPK_KEY_ALIAS, INJECTAPK_KEY_PASSWORD

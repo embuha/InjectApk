@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">InjectApk</string>
+    <string name="app_tagline">Analyze • Optimize • Inject</string>
+    <string name="app_footer">Powerful APK Tool for Android</string>
+
+    <string name="add_apk_title">Tambah File APK</string>
+    <string name="add_apk_subtitle">Pilih file APK dari penyimpanan perangkat untuk dianalisis dan diperbaiki.</string>
+    <string name="pick_apk">Pilih File APK</string>
+    <string name="pick_file_type_title">Pilih Jenis File</string>
+    <string name="pick_file_type_subtitle">Pilih jenis file yang ingin Anda buka:</string>
+    <string name="installed_app_title">Apk Terinstall</string>
+    <string name="installed_app_subtitle">Pilih aplikasi yang sudah terpasang di perangkat Anda</string>
+    <string name="apk_file_title">Apk File</string>
+    <string name="apk_file_subtitle">Pilih file APK dari penyimpanan perangkat Anda</string>
+
+    <string name="history_title">Riwayat</string>
+    <string name="history_subtitle">Lihat riwayat proses</string>
+    <string name="about_title">About</string>
+    <string name="about_subtitle">Tentang InjectApk</string>
+
+    <string name="nav_home">InjectApk</string>
+    <string name="nav_antisplit">Antisplit</string>
+    <string name="nav_files">File Manager</string>
+
+    <string name="perm_title">Izin Akses</string>
+    <string name="perm_step_notification">Notifikasi</string>
+    <string name="perm_step_storage">Penyimpanan</string>
+    <string name="perm_step_background">Latar Belakang</string>
+    <string name="perm_step_shizuku">Shizuku</string>
+    <string name="perm_granted">Aktif</string>
+    <string name="perm_denied">Belum diberikan</string>
+    <string name="perm_not_installed">Tidak terpasang</string>
+    <string name="perm_grant">Izinkan</string>
+    <string name="perm_continue">Lanjutkan</string>
+    <string name="perm_skip">Lewati</string>
+</resources>
